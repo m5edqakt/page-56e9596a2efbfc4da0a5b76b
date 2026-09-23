@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ae434a6ba021ffd3fe5e2f96",
+  "owner": "m5edqakt",
+  "repo": "page-56e9596a2efbfc4da0a5b76b",
+  "title": "白嫖机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "56e9596a2efbfc4da0a5b76b",
+      "a": "白嫖机场",
+      "b": "稳定全球clash加速器",
+      "entity": "白嫖机场",
+      "brand": "白嫖机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d0024dc44038fa6b43fb49be4d8b82a5f8a20ea6faaa15f3c7ba5b9cc782dea3",
+      "content": {
+        "primary_entity": "白嫖机场",
+        "keyword1": "白嫖机场",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，Windows 用 Clash Verge，macOS 用 ClashX，iOS 用 Shadowrocket，Android 用 Clash for Android，配置时导入订阅链接即可。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备量与流量需求选套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐轻松连接",
+          "AI_DESCRIPTION": "，白嫖机场提供三档套餐，覆盖从个人到团队的设备与流量需求，支持主流客户端订阅导入，线路针对流媒体与游戏场景优化，可按月或按年付费，适合需要稳定跨境访问的用户。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和订阅周期三个角度选套餐，避免资源浪费。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合手机加电脑双设备，100GB 流量满足日常浏览与轻量流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版支持 5 台设备，300GB 流量与 IPLC 专线适合多终端家庭或游戏用户。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与 1000GB 流量，适合小型团队共享与高带宽需求。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量与线路",
+          "AI_FEATURE_TITLE_3": "团队共享",
+          "AI_GUIDE_INTRO": "选服务、看适配、配订阅，三步完成连接设置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "白嫖机场面向多设备用户提供订阅式网络加速服务，套餐覆盖个人与团队场景，客户端支持主流平台，按流量与设备数量灵活选择，帮助用户稳定访问全球网络资源。",
+          "AI_HERO_SUBTITLE": "多设备订阅式加速服务",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "主流客户端订阅导入",
+          "AI_HIGHLIGHT_3": "流媒体与游戏线路优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备和流量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，查看对应客户端的适配要求与配置文档。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，在客户端中导入订阅并启用配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "白嫖机场稳定加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别适合什么用户？",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备的轻度用户；旗舰版适合需要专线和流媒体解锁的多设备用户；团队版面向 20 台设备以内的高流量场景。",
+          "AI_FAQ_QUESTION_2": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_2": "功能与流量额度一致，仅计费周期不同。年付价格相当于十个月月付费用，长期使用可选年付节省开支。",
+          "AI_FAQ_QUESTION_3": "一台设备可以同时用多个客户端吗？",
+          "AI_FAQ_ANSWER_3": "套餐限制的是同时在线设备数量，并非客户端种类。同一设备上可在不同客户端间切换，但同时在线数不能超过所选档位上限。",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_4": "当月流量耗尽后会暂停服务，可等待下月重置或升级到更高档位。团队版流量额度较大，适合持续高负载使用。",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "购买后在对应客户端中找到订阅导入功能，粘贴链接并更新节点列表。不同客户端操作路径略有差异，可参照其使用文档完成。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qfmao.cn",
+    "host": "qfmao.cn"
+  },
+  "file_hashes": {
+    "index.html": "06b14f6446c9d1de6e68e85235eb126d18a9e040ab38171c21a20e3974cea32f",
+    "sitemap.xml": "b88adf1957dd527c11ef335f02ba142a6d12736b7f7b5b3706ba3135f0542abe",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1837dbe6dc44d680a129b83da90d433bd038ddb94e46d3be48a45e605500bd9b",
+    "robots.txt": "11e08f6935aca9adc8b855606d5fd5e6e6896aa1c73b0269d30a1c68cec9946f",
+    "4d2a4cf9ab297c2b3aca85874844cc74.txt": "8cfa358b27eb2df097e6f9f180c879cc4bb345c33a08cc822f163c1c3a86a90a"
+  },
+  "revision": "dd6232ca173b13b360ee5cb8d53ef33d070da05dbf71ff658be90defb658f4e5"
+}
